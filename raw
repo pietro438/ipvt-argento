@@ -1,0 +1,60 @@
+#EXTM3U
+
+# ===== NACIONALES =====
+#EXTINF:-1 group-title="TDA Nacional",TV Pública
+https://edge-live01-sl.cvattv.com.ar/live/c7eds/tvpublica/sa_live.isml/playlist.m3u8
+
+#EXTINF:-1 group-title="TDA Nacional",Encuentro
+https://edge-live01-sl.cvattv.com.ar/live/c7eds/encuentro/sa_live.isml/playlist.m3u8
+
+#EXTINF:-1 group-title="TDA Nacional",Pakapaka
+https://edge-live01-sl.cvattv.com.ar/live/c7eds/pakapaka/sa_live.isml/playlist.m3u8
+
+#EXTINF:-1 group-title="TDA Nacional",DeporTV
+https://edge-live01-sl.cvattv.com.ar/live/c7eds/deportv/sa_live.isml/playlist.m3u8
+
+#EXTINF:-1 group-title="TDA Nacional",Cine.AR
+https://edge-live01-sl.cvattv.com.ar/live/c7eds/cinear/sa_live.isml/playlist.m3u8
+
+# ===== NOTICIAS =====
+#EXTINF:-1 group-title="Noticias",C5N
+https://live-hls-web-aje.getstream.io/live/aje-c5n/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",Crónica TV
+https://live-edge01.telecentro.net.ar/live/smil:cronica.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",Canal 26
+https://live-edge01.telecentro.net.ar/live/smil:canal26.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",A24
+https://mdstrm.com/live-stream-playlist/5c3b8c3b6c8c3b0014d8edc.m3u8
+
+# ===== BUENOS AIRES =====
+#EXTINF:-1 group-title="Buenos Aires",Telefe
+https://mdstrm.com/live-stream-playlist/5c3b8c3b6c8c3b0014d8edc.m3u8
+
+#EXTINF:-1 group-title="Buenos Aires",El Trece
+https://live-01-telecentro.akamaized.net/telecentro/eltrece/playlist.m3u8
+
+#EXTINF:-1 group-title="Buenos Aires",América TV
+https://mdstrm.com/live-stream-playlist/5c3b8c3b6c8c3b0014d8edc.m3u8
+
+#EXTINF:-1 group-title="Buenos Aires",Canal 9
+https://mdstrm.com/live-stream-playlist/5c3b8c3b6c8c3b0014d8edc.m3u8
+
+# ===== ROSARIO =====
+#EXTINF:-1 group-title="Rosario",El Tres Rosario
+https://streaming.rosario3.com/eltres/stream.m3u8
+
+#EXTINF:-1 group-title="Rosario",Telefe Rosario (Canal 5)
+https://streaming.telefe.com/rosario/stream.m3u8
+
+#EXTINF:-1 group-title="Rosario",Somos Rosario
+https://streaming.somosrosario.com/stream.m3u8
+
+# ===== CULTURA / VARIOS =====
+#EXTINF:-1 group-title="Cultura",UN3
+https://un3tv.akamaized.net/hls/live/2037229/stream1/playlist.m3u8
+
+#EXTINF:-1 group-title="Música",CM
+https://cmcanalmusica.com/hls/live/2008141/cm/playlist.m3u8  
